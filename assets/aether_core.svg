@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Aether Core - DNA Synthetic Storage">
+  <defs>
+    <radialGradient id="bgVignette" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#0b1020" stop-opacity="0.9" />
+      <stop offset="55%" stop-color="#070a14" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#03040a" stop-opacity="0.98" />
+    </radialGradient>
+
+    <linearGradient id="edgeMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc" stop-opacity="0.55" />
+      <stop offset="35%" stop-color="#cbd5e1" stop-opacity="0.35" />
+      <stop offset="70%" stop-color="#94a3b8" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#e2e8f0" stop-opacity="0.45" />
+    </linearGradient>
+
+    <linearGradient id="topFace" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141a2f" />
+      <stop offset="55%" stop-color="#0d1430" />
+      <stop offset="100%" stop-color="#0b0f22" />
+    </linearGradient>
+
+    <linearGradient id="leftFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a1024" />
+      <stop offset="55%" stop-color="#070b1a" />
+      <stop offset="100%" stop-color="#050714" />
+    </linearGradient>
+
+    <linearGradient id="rightFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f1633" />
+      <stop offset="50%" stop-color="#0a0f22" />
+      <stop offset="100%" stop-color="#070914" />
+    </linearGradient>
+
+    <radialGradient id="bioCore" cx="46%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#bffcff" stop-opacity="0.95" />
+      <stop offset="22%" stop-color="#38f3ff" stop-opacity="0.95" />
+      <stop offset="52%" stop-color="#7a3cff" stop-opacity="0.85" />
+      <stop offset="78%" stop-color="#2a0c6a" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#070414" stop-opacity="0.05" />
+    </radialGradient>
+
+    <radialGradient id="bioCoreHotspot" cx="38%" cy="34%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.85" />
+      <stop offset="18%" stop-color="#88fbff" stop-opacity="0.65" />
+      <stop offset="55%" stop-color="#6b2bff" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="softGlowCyan" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="8" result="b" />
+      <feColorMatrix in="b" type="matrix"
+        values="0 0 0 0 0.10
+                0 0 0 0 0.85
+                0 0 0 0 0.95
+                0 0 0 0.85 0" result="c" />
+      <feMerge>
+        <feMergeNode in="c" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="softGlowPurple" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="10" result="b" />
+      <feColorMatrix in="b" type="matrix"
+        values="0 0 0 0 0.50
+                0 0 0 0 0.18
+                0 0 0 0 0.98
+                0 0 0 0.8 0" result="c" />
+      <feMerge>
+        <feMergeNode in="c" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="innerShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feOffset dx="0" dy="10" />
+      <feGaussianBlur stdDeviation="12" result="off" />
+      <feComposite in="off" in2="SourceAlpha" operator="out" result="shadow" />
+      <feColorMatrix in="shadow" type="matrix"
+        values="0 0 0 0 0
+                0 0 0 0 0
+                0 0 0 0 0
+                0 0 0 0.55 0" />
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="specular" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.6" result="b" />
+      <feColorMatrix in="b" type="matrix"
+        values="1 0 0 0 0
+                0 1 0 0 0
+                0 0 1 0 0
+                0 0 0 0.55 0" />
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="cubeClip">
+      <path d="M 600 220 L 820 350 L 600 480 L 380 350 Z
+               L 380 620 L 600 760 L 820 620 L 820 350
+               L 600 480 L 600 760 L 380 620 L 380 350 Z" />
+    </clipPath>
+
+    <path id="topRounded" d="M 600 220
+      Q 620 228 820 350
+      Q 828 372 600 480
+      Q 372 372 380 350
+      Q 580 228 600 220 Z" />
+
+    <path id="leftRounded" d="M 380 350
+      Q 372 372 380 620
+      Q 388 640 600 760
+      Q 612 742 600 480
+      Q 388 372 380 350 Z" />
+
+    <path id="rightRounded" d="M 820 350
+      Q 812 372 820 620
+      Q 812 640 600 760
+      Q 588 742 600 480
+      Q 812 372 820 350 Z" />
+  </defs>
+
+  <rect width="1200" height="1200" fill="url(#bgVignette)" />
+
+  <g transform="translate(0 20)">
+    <g opacity="0.55" filter="url(#softGlowPurple)">
+      <path d="M 600 208 L 850 350 L 600 492 L 350 350 Z" fill="#3b1bff" opacity="0.18" />
+    </g>
+
+    <g filter="url(#innerShadow)">
+      <use href="#leftRounded" fill="url(#leftFace)" />
+      <use href="#rightRounded" fill="url(#rightFace)" />
+      <use href="#topRounded" fill="url(#topFace)" />
+    </g>
+
+    <g opacity="0.55">
+      <use href="#leftRounded" fill="none" stroke="url(#edgeMetal)" stroke-width="10" stroke-linejoin="round" />
+      <use href="#rightRounded" fill="none" stroke="url(#edgeMetal)" stroke-width="10" stroke-linejoin="round" />
+      <use href="#topRounded" fill="none" stroke="url(#edgeMetal)" stroke-width="10" stroke-linejoin="round" />
+    </g>
+
+    <g clip-path="url(#cubeClip)">
+      <g opacity="0.45" filter="url(#softGlowCyan)">
+        <ellipse cx="600" cy="520" rx="250" ry="180" fill="url(#bioCore)" />
+      </g>
+      <g opacity="0.9" filter="url(#softGlowPurple)">
+        <ellipse cx="600" cy="510" rx="210" ry="150" fill="url(#bioCoreHotspot)" />
+      </g>
+
+      <g opacity="0.55">
+        <path d="M 485 590 C 520 540, 570 520, 630 520 C 690 520, 735 548, 760 595" fill="none" stroke="#a5f3fc" stroke-opacity="0.22" stroke-width="2" />
+        <path d="M 465 535 C 510 500, 560 485, 610 488 C 670 492, 720 520, 750 560" fill="none" stroke="#c4b5fd" stroke-opacity="0.18" stroke-width="2" />
+        <path d="M 520 650 C 560 612, 600 600, 650 602 C 705 605, 735 628, 760 660" fill="none" stroke="#67e8f9" stroke-opacity="0.16" stroke-width="2" />
+      </g>
+    </g>
+
+    <g opacity="0.85" filter="url(#specular)">
+      <path d="M 430 360 L 600 458" fill="none" stroke="#e2e8f0" stroke-opacity="0.16" stroke-width="3" stroke-linecap="round" />
+      <path d="M 770 360 L 600 458" fill="none" stroke="#e2e8f0" stroke-opacity="0.14" stroke-width="3" stroke-linecap="round" />
+      <path d="M 600 232 L 772 332" fill="none" stroke="#f8fafc" stroke-opacity="0.12" stroke-width="3" stroke-linecap="round" />
+      <path d="M 600 232 L 428 332" fill="none" stroke="#f8fafc" stroke-opacity="0.12" stroke-width="3" stroke-linecap="round" />
+    </g>
+
+    <g stroke="#e5e7eb" stroke-opacity="0.5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g opacity="0.45">
+        <path d="M 404 392 L 520 458" />
+        <path d="M 408 440 L 540 516" />
+        <path d="M 414 490 L 555 572" />
+        <path d="M 420 540 L 572 628" />
+        <path d="M 426 590 L 588 684" />
+      </g>
+
+      <g opacity="0.42">
+        <path d="M 796 392 L 680 458" />
+        <path d="M 792 440 L 660 516" />
+        <path d="M 786 490 L 645 572" />
+        <path d="M 780 540 L 628 628" />
+        <path d="M 774 590 L 612 684" />
+      </g>
+
+      <g opacity="0.4">
+        <path d="M 520 308 L 600 352 L 680 308" />
+        <path d="M 480 330 L 600 400 L 720 330" />
+        <path d="M 450 352 L 600 440 L 750 352" />
+      </g>
+
+      <g opacity="0.55">
+        <circle cx="520" cy="458" r="3.2" fill="#f8fafc" fill-opacity="0.45" />
+        <circle cx="540" cy="516" r="3.2" fill="#f8fafc" fill-opacity="0.4" />
+        <circle cx="555" cy="572" r="3.2" fill="#f8fafc" fill-opacity="0.38" />
+        <circle cx="572" cy="628" r="3.2" fill="#f8fafc" fill-opacity="0.36" />
+        <circle cx="588" cy="684" r="3.2" fill="#f8fafc" fill-opacity="0.34" />
+
+        <circle cx="680" cy="458" r="3.2" fill="#f8fafc" fill-opacity="0.45" />
+        <circle cx="660" cy="516" r="3.2" fill="#f8fafc" fill-opacity="0.4" />
+        <circle cx="645" cy="572" r="3.2" fill="#f8fafc" fill-opacity="0.38" />
+        <circle cx="628" cy="628" r="3.2" fill="#f8fafc" fill-opacity="0.36" />
+        <circle cx="612" cy="684" r="3.2" fill="#f8fafc" fill-opacity="0.34" />
+      </g>
+    </g>
+
+    <g opacity="0.55" filter="url(#softGlowCyan)">
+      <path d="M 600 470 C 640 470, 690 490, 720 520 C 750 550, 740 590, 700 610
+               C 660 630, 620 628, 590 610 C 560 592, 540 560, 548 532
+               C 556 500, 570 470, 600 470 Z"
+            fill="#22d3ee" fill-opacity="0.18" />
+    </g>
+
+    <g opacity="0.5" filter="url(#softGlowPurple)">
+      <path d="M 600 498 C 650 498, 692 520, 708 550 C 724 582, 700 616, 650 628
+               C 600 640, 560 622, 540 596 C 520 570, 520 530, 560 512
+               C 575 504, 588 498, 600 498 Z"
+            fill="#7c3aed" fill-opacity="0.14" />
+    </g>
+
+    <g opacity="0.35">
+      <path d="M 600 220 L 820 350" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" stroke-linecap="round" />
+      <path d="M 600 220 L 380 350" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2" stroke-linecap="round" />
+      <path d="M 380 620 L 600 760" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2" stroke-linecap="round" />
+      <path d="M 820 620 L 600 760" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2" stroke-linecap="round" />
+      <path d="M 380 350 L 380 620" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2" stroke-linecap="round" />
+      <path d="M 820 350 L 820 620" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2" stroke-linecap="round" />
+    </g>
+  </g>
+</svg>
+
